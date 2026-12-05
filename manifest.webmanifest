@@ -1,0 +1,16 @@
+{
+  "name": "Enfermería HUM 360",
+  "short_name": "HUM 360",
+  "description": "Tu cuadrante rotativo de enfermería. Funciona sin conexión y tus datos no salen del móvil.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F5F4",
+  "theme_color": "#0B2A3C",
+  "icons": [
+    { "src": "apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
